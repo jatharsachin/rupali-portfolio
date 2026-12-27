@@ -1,0 +1,7 @@
+# Local backups & temporary scripts
+index_backup_before_revamp.html
+script_backup_before_revamp.js
+*.py
+__pycache__/
+target_content.txt
+Start_Portfolio.bat

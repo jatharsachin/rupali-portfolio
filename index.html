@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rupali Bhaskar Harde — B.Ed. E-Portfolio (SPPU)</title>
+    <meta name="description" content="Academic Digital E-Portfolio of Rupali Bhaskar Harde (M.Sc. Mathematics, B.Ed. — Savitribai Phule Pune University)">
+
+    <!-- Editorial Typography: Fraunces + Plus Jakarta Sans + Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Modern Academic Editorial Stylesheet -->
+    <link rel="stylesheet" href="styles_v19.css">
+</head>
+<body>
+
+    <!-- Ambient Scholarly Background -->
+    <div class="ambient-background-container" aria-hidden="true">
+        <div class="glow-blob blob-pink"></div>
+        <div class="glow-blob blob-blue"></div>
+        <div class="glow-blob blob-purple"></div>
+
+        <div class="floating-symbol sym-1">π</div>
+        <div class="floating-symbol sym-2">∑</div>
+        <div class="floating-symbol sym-3">∞</div>
+        <div class="floating-symbol sym-4">√x</div>
+        <div class="floating-symbol sym-5">∫</div>
+        <div class="floating-symbol sym-6">y = mx+c</div>
+        <div class="floating-symbol sym-7">🎓</div>
+        <div class="floating-symbol sym-8">📚</div>
+        <div class="floating-symbol sym-9">Δ</div>
+        <div class="floating-symbol sym-10">sin θ</div>
+        <div class="floating-symbol sym-11">x² + y² = r²</div>
+        <div class="floating-symbol sym-12">f(x) = dy/dx</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" aria-label="Primary Navigation">
+        <div class="nav-content">
+            <a href="#home" class="logo">
+                <img src="profile.webp" alt="Rupali Harde">
+                <span class="logo-text-group">
+                    <span>R. B. Harde</span>
+                    <span class="logo-sub">B.Ed. E-Portfolio</span>
+                </span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reflections">Reflections</a></li>
+                <li><a href="#feedback-corner">Feedback</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button type="button" class="nav-print-btn" onclick="window.print()" title="Print E-Portfolio / प्रिंट काढा">
+                    <span>🖨️</span>
+                    <span class="print-label">Print</span>
+                </button>
+                <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SPPU Examiners Welcome Popup Modal -->
+    <div id="welcome-toast" class="welcome-toast-overlay" role="dialog" aria-modal="true" aria-labelledby="welcome-toast-title">
+        <div class="welcome-popup-card">
+            <button type="button" class="close-toast-btn" onclick="closeWelcomeToast()" title="Close / बंद करा" aria-label="Close welcome dialog">&times;</button>
+            <div class="toast-icon" aria-hidden="true">🏛️</div>
+            <div class="toast-content">
+                <h4 class="toast-title" id="welcome-toast-title">आदरणीय परीक्षकांचे सहर्ष स्वागत!</h4>
+                <p class="toast-text-mr">सावित्रीबाई फुले पुणे विद्यापीठाच्या आदरणीय बाह्य व अंतर्गत परीक्षकांचे B.Ed. e-Portfolio व तोंडी परीक्षेसाठी (BED 209) मनःपूर्वक स्वागत!</p>
+                <p class="toast-text-en">A warm welcome to the esteemed SPPU External &amp; Internal Examiners for the First Year B.Ed. e-Portfolio &amp; Viva Voce Examination.</p>
+                <div class="toast-hint">
+                    <span>💡</span> Click anywhere to close / बंद करण्यासाठी कुठेही क्लिक करा
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-inner fade-in">
+            <div class="hero-copy">
+                <div class="hero-badge">
+                    <span class="hero-badge-dot"></span>
+                    SPPU B.Ed. · Academic Year 2025–26
+                </div>
+
+                <h1 class="main-title">
+                    My Teaching Journey
+                    <span class="hero-title-mr">माझा अध्यापन प्रवास</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    E-Portfolio of <span id="typing-text"></span>
+                </p>
+
+                <div class="hero-credentials">
+                    <div class="credential-pill">
+                        <span class="credential-pill-label">Specialization</span>
+                        <span class="credential-pill-value">M.Sc. Mathematics</span>
+                    </div>
+                    <div class="credential-pill">
+                        <span class="credential-pill-label">University</span>
+                        <span class="credential-pill-value">SPPU, Pune</span>
+                    </div>
+                    <div class="credential-pill">
+                        <span class="credential-pill-label">Practicals</span>
+                        <span class="credential-pill-value">17 Subjects (Sem I &amp; II)</span>
+                    </div>
+                </div>
+
+                <!-- Viva Presentation Quick Links Panel -->
+                <div class="viva-quick-links">
+                    <div class="viva-label">
+                        <span>🎯</span> Viva Presentation Shortcuts / तोंडी परीक्षा द्रुत दुवे
+                    </div>
+                    <div class="viva-btn-row">
+                        <a href="#education" class="viva-btn btn-education">🎓 Certificates / प्रमाणपत्रे</a>
+                        <a href="javascript:void(0)" onclick="openProject('project_205')" class="viva-btn btn-internship">🏫 BED 205: Internship / छात्रसेवाकाळ</a>
+                        <a href="javascript:void(0)" onclick="openProject('project_207')" class="viva-btn btn-ict">💻 BED 207: ICT / माहिती संप्रेषण</a>
+                        <a href="#reflections" class="viva-btn btn-reflections">🧠 Reflections / स्व-चिंतन</a>
+                        <a href="#gallery" class="viva-btn btn-gallery">📸 Gallery / गॅलरी</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="portrait-frame">
+                    <img src="profile.webp" alt="Rupali Bhaskar Harde" class="main-profile-pic">
+                    <div class="portrait-caption">
+                        <strong>Rupali Bhaskar Harde</strong>
+                        <span>रूपाली भास्कर हारदे · M.Sc. (Math), B.Ed.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Profile · परिचय</span>
+                <h2 class="section-title">
+                    About Me
+                    <span class="section-title-mr">माझा परिचय</span>
+                </h2>
+            </div>
+
+            <div class="card designer-card about-shell">
+                <div class="highlight-box">
+                    <div class="meta-facts-grid">
+                        <div class="meta-fact">
+                            <span class="meta-fact-label">📘 अभ्यासक्रम (Course)</span>
+                            <span class="meta-fact-value">बी.एड. (B.Ed.)</span>
+                        </div>
+                        <div class="meta-fact">
+                            <span class="meta-fact-label">📅 शैक्षणिक वर्ष (Academic Year)</span>
+                            <span class="meta-fact-value">२०२५-२६</span>
+                        </div>
+                        <div class="meta-fact">
+                            <span class="meta-fact-label">🏫 महाविद्यालय (College)</span>
+                            <span class="meta-fact-value">ग्रामोन्नती मंडळ शिक्षणशास्त्र महाविद्यालय, वारूळवाडी नारायणगाव</span>
+                        </div>
+                        <div class="meta-fact">
+                            <span class="meta-fact-label">🎓 विद्यापीठ (University)</span>
+                            <span class="meta-fact-value">सावित्रीबाई फुले पुणे विद्यापीठ (SPPU)</span>
+                        </div>
+                    </div>
+
+                    <div class="quote-style">
+                        "शिक्षण हे समाज परिवर्तनाचे सर्वात प्रभावी साधन आहे."
+                    </div>
+                </div>
+
+                <div class="bilingual-prose">
+                    <div class="prose-block">
+                        <span class="prose-lang-tag">English</span>
+                        <p>Hello! My name is <strong>Rupali Bhaskar Harde</strong>. I am currently pursuing my B.Ed. from Savitribai Phule Pune University (SPPU). I am proudly associated with <strong>Gramonnati Mandal Shikshanshastra Mahavidyalaya, Warulwadi Narayangaon</strong>, where I am learning and growing as an educator.</p>
+                    </div>
+                    <div class="prose-block">
+                        <span class="prose-lang-tag">मराठी</span>
+                        <p>नमस्कार! माझे नाव <strong>रूपाली भास्कर हारदे</strong> आहे. मी सावित्रीबाई फुले पुणे विद्यापीठांतर्गत (SPPU) बी.एड. (B.Ed.) चे शिक्षण घेत आहे. सध्या मी <strong>ग्रामोन्नती मंडळ शिक्षणशास्त्र महाविद्यालय, वारूळवाडी नारायणगाव</strong> येथे शिक्षण घेत असून, एक आदर्श शिक्षिका होण्यासाठी प्रयत्नशील आहे.</p>
+                    </div>
+                </div>
+
+                <!-- Academic Affiliations -->
+                <h3 class="sub-heading"><span>🏛️</span> Academic Affiliations / शैक्षणिक संलग्नता</h3>
+                <div class="grid-2">
+                    <div class="affiliation-card">
+                        <div>
+                            <div class="affiliation-top">
+                                <img src="sppu-logo.webp" alt="SPPU Logo" class="affiliation-logo">
+                                <div>
+                                    <h4>सावित्रीबाई फुले पुणे विद्यापीठ</h4>
+                                    <p>Savitribai Phule Pune University</p>
+                                </div>
+                            </div>
+                            <div class="affiliation-campus">
+                                <img src="sppu-campus.webp" alt="SPPU Campus" loading="lazy">
+                            </div>
+                        </div>
+                        <p class="affiliation-note">SPPU certifies her Mathematics Degrees &amp; teacher training course. 🎓</p>
+                    </div>
+
+                    <div class="affiliation-card">
+                        <div>
+                            <div class="affiliation-top">
+                                <img src="gramonnati-logo.webp" alt="Gramonnati Logo" class="affiliation-logo">
+                                <div>
+                                    <h4>GM शिक्षणशास्त्र महाविद्यालय</h4>
+                                    <p>Warulwadi, Narayangaon</p>
+                                </div>
+                            </div>
+                            <div class="affiliation-campus">
+                                <img src="gramonnati-campus.webp" alt="Gramonnati Campus" loading="lazy">
+                            </div>
+                        </div>
+                        <p class="affiliation-note">The esteemed institute where she is currently pursuing B.Ed. 🏫</p>
+                    </div>
+                </div>
+
+                <!-- Career Objective & Teaching Philosophy -->
+                <div class="pillar-grid">
+                    <div class="pillar-card">
+                        <h3><span>🎯</span> Career Objective / माझे ध्येय</h3>
+                        <p>To build a career in the teaching profession to help and motivate students in achieving their goals through my best knowledge and efforts.</p>
+                        <p>माझे मुख्य ध्येय शिक्षण क्षेत्रात एक उत्तम करिअर घडवणे हे आहे. मला माझ्या सर्वोत्तम ज्ञानाचा आणि प्रयत्नांचा वापर करून विद्यार्थ्यांना त्यांची ध्येये साध्य करण्यासाठी मदत करायची आहे आणि त्यांना नेहमी प्रेरित करायचे आहे.</p>
+                    </div>
+
+                    <div class="pillar-card maroon-top">
+                        <h3><span>💡</span> Teaching Philosophy / माझी अध्यापन पद्धती</h3>
+                        <p>I believe that every student has the potential to excel when provided with the right guidance and a supportive environment. My approach focuses on simplifying complex mathematical concepts, fostering critical thinking, and encouraging active participation.</p>
+                        <p>माझा असा विश्वास आहे की योग्य मार्गदर्शन आणि सकारात्मक वातावरण मिळाल्यास प्रत्येक विद्यार्थी प्रगती करू शकतो. गणितातील कठीण संकल्पना सोप्या करून सांगणे, विद्यार्थ्यांमध्ये तार्किक विचारक्षमता वाढवणे आणि त्यांना शिकण्यासाठी प्रेरित करणे यावर माझा भर असतो.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section dark-bg">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Academic Record · प्रमाणपत्रे</span>
+                <h2 class="section-title text-light">
+                    Educational Qualifications &amp; Certificates
+                    <span class="section-title-mr">शैक्षणिक पात्रता आणि प्रमाणपत्रे</span>
+                </h2>
+            </div>
+
+            <div class="edu-grid">
+                <!-- M.Sc (Mathematics) -->
+                <div class="certificate-card">
+                    <div>
+                        <div class="certificate-header">
+                            <h3>M.Sc (Mathematics) / एम.एस्सी. (गणित)</h3>
+                            <div class="certificate-meta">
+                                <span class="date">2020 · SPPU Pune</span>
+                                <span class="marks">Marks/गुण: 5.8 CGPA 🏆</span>
+                            </div>
+                        </div>
+                        <div class="certificate-img-container" onclick="window.open('msc-result.pdf', '_blank')" title="Click to view PDF / PDF पाहण्यासाठी क्लिक करा">
+                            <img src="msc-result.webp" alt="M.Sc. Certificate" loading="lazy">
+                        </div>
+                    </div>
+                    <a href="msc-result.pdf" target="_blank" class="view-pdf-btn">📄 View Original PDF / मूळ PDF पहा</a>
+                </div>
+
+                <!-- B.Sc (Mathematics) -->
+                <div class="certificate-card">
+                    <div>
+                        <div class="certificate-header">
+                            <h3>B.Sc (Mathematics) / बी.एस्सी. (गणित)</h3>
+                            <div class="certificate-meta">
+                                <span class="date">2018 · SPPU Pune</span>
+                                <span class="marks">Marks/गुण: 69.94% ⭐</span>
+                            </div>
+                        </div>
+                        <div class="certificate-img-container" onclick="window.open('bsc-result.pdf', '_blank')" title="Click to view PDF / PDF पाहण्यासाठी क्लिक करा">
+                            <img src="bsc-result.webp" alt="B.Sc. Certificate" loading="lazy">
+                        </div>
+                    </div>
+                    <a href="bsc-result.pdf" target="_blank" class="view-pdf-btn">📄 View Original PDF / मूळ PDF पहा</a>
+                </div>
+
+                <!-- H.S.C. -->
+                <div class="certificate-card">
+                    <div>
+                        <div class="certificate-header">
+                            <h3>H.S.C. / १२ वी</h3>
+                            <div class="certificate-meta">
+                                <span class="date">2015 · Pune Board</span>
+                                <span class="marks">Marks/गुण: 66.62% ✨</span>
+                            </div>
+                        </div>
+                        <div class="certificate-img-container" onclick="window.open('hsc-result.pdf', '_blank')" title="Click to view PDF / PDF पाहण्यासाठी क्लिक करा">
+                            <img src="hsc-result.webp" alt="HSC Certificate" loading="lazy">
+                        </div>
+                    </div>
+                    <a href="hsc-result.pdf" target="_blank" class="view-pdf-btn">📄 View Original PDF / मूळ PDF पहा</a>
+                </div>
+
+                <!-- S.S.C. -->
+                <div class="certificate-card">
+                    <div>
+                        <div class="certificate-header">
+                            <h3>S.S.C. / १० वी</h3>
+                            <div class="certificate-meta">
+                                <span class="date">2013 · Pune Board</span>
+                                <span class="marks">Marks/गुण: 75.09% 🌟</span>
+                            </div>
+                        </div>
+                        <div class="certificate-img-container" onclick="window.open('10th-result.pdf', '_blank')" title="Click to view PDF / PDF पाहण्यासाठी क्लिक करा">
+                            <img src="10th-result.webp" alt="10th Certificate" loading="lazy">
+                        </div>
+                    </div>
+                    <a href="10th-result.pdf" target="_blank" class="view-pdf-btn">📄 View Original PDF / मूळ PDF पहा</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Competencies Section -->
+    <section id="skills" class="section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Strengths · कौशल्ये</span>
+                <h2 class="section-title">
+                    Core Competencies &amp; Skills
+                    <span class="section-title-mr">मुख्य क्षमता आणि कौशल्ये</span>
+                </h2>
+            </div>
+
+            <div class="grid-2">
+                <!-- Professional Skills Card -->
+                <div class="card designer-card">
+                    <h3 class="card-heading">
+                        <span class="card-heading-icon">🎓</span>
+                        Professional Skills / व्यावसायिक कौशल्ये
+                    </h3>
+                    <ul class="skills-list">
+                        <li class="skill-item">
+                            <div class="skill-title">🗣️ Communication Skills / संवाद कौशल्ये</div>
+                            <p class="skill-desc-en">Excellent communication skill to deliver the subject in an easy and effective way.
+                                <span class="skill-desc-mr">विषय सोप्या आणि अत्यंत प्रभावी पद्धतीने शिकवण्यासाठी उत्कृष्ट संवाद कौशल्य.</span>
+                            </p>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-title">💻 Modern Teaching Aids / आधुनिक शैक्षणिक साधने</div>
+                            <p class="skill-desc-en">Knowledge in utilizing modern educational technologies and teaching aids.
+                                <span class="skill-desc-mr">डिजिटल आणि आधुनिक अध्यापन साधनांचा वापर करण्याचे परिपूर्ण ज्ञान.</span>
+                            </p>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-title">🤝 Student-Centric Approach / विद्यार्थी-केंद्री दृष्टिकोन</div>
+                            <p class="skill-desc-en">Caring attitude towards student’s needs and concerns.
+                                <span class="skill-desc-mr">विद्यार्थ्यांच्या गरजा आणि अडचणींबद्दल संवेदनशील आणि काळजीवाहू दृष्टिकोन.</span>
+                            </p>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-title">💡 Critical Thinking / तार्किक विचारक्षमता</div>
+                            <p class="skill-desc-en">Fostering critical and analytical thinking among students.
+                                <span class="skill-desc-mr">विद्यार्थ्यांमध्ये तार्किक विचारक्षमता व चौकस बुद्धी विकसित करण्याचे कौशल्य.</span>
+                            </p>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-title">📊 Effective Assessment / प्रभावी मूल्यमापन</div>
+                            <p class="skill-desc-en">Proficiency in continuous comprehensive evaluation and assessment.
+                                <span class="skill-desc-mr">सातत्यपूर्ण सर्वंकष मूल्यमापन (CCE) आणि योग्य चाचणी तंत्रांचा प्रभावी वापर.</span>
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Personal Qualities Card -->
+                <div class="card designer-card">
+                    <h3 class="card-heading">
+                        <span class="card-heading-icon maroon">✨</span>
+                        Personal Qualities / वैयक्तिक गुण
+                    </h3>
+                    <div class="skills-list">
+                        <div class="exp-item">
+                            <h4>👨‍🎓 Student Engagement / विद्यार्थी सहभाग</h4>
+                            <p>Creating interactive and lively classroom sessions.
+                                <span class="skill-desc-mr">वर्ग अध्यापनात विद्यार्थ्यांचा उत्स्फूर्त सहभाग आणि परस्परसंवाद वाढवणे.</span>
+                            </p>
+                        </div>
+                        <div class="exp-item">
+                            <h4>🧠 Problem Solving / समस्या निराकरण</h4>
+                            <p>Specialized in analytical and mathematical problem-solving methodologies.
+                                <span class="skill-desc-mr">विश्लेषणात्मक आणि गणितीय समस्या सोडवण्याच्या पद्धतींमध्ये विशेष प्राविण्य.</span>
+                            </p>
+                        </div>
+                        <div class="exp-item">
+                            <h4>🌐 Adaptability / अनुकूलन क्षमता</h4>
+                            <p>Quick to adopt new educational technologies (EdTech) and virtual teaching tools.
+                                <span class="skill-desc-mr">नवीन शैक्षणिक तंत्रज्ञान आणि आभासी अध्यापन साधनांचा जलद अवलंब करण्याची क्षमता.</span>
+                            </p>
+                        </div>
+                        <div class="exp-item">
+                            <h4>🌟 Empathy &amp; Patience / सहानुभूती आणि संयम</h4>
+                            <p>Understanding students' diverse backgrounds and guiding them with immense patience.
+                                <span class="skill-desc-mr">विद्यार्थ्यांची वैयक्तिक पार्श्वभूमी समजून घेऊन त्यांना अत्यंत संयमाने मार्गदर्शन करणे.</span>
+                            </p>
+                        </div>
+                        <div class="exp-item">
+                            <h4>🤝 Leadership &amp; Teamwork / नेतृत्व आणि संघभावना</h4>
+                            <p>Organizing co-curricular activities collaboratively and leading school events successfully.
+                                <span class="skill-desc-mr">सहशालेय उपक्रमांचे आयोजन करून संघभावनेतून शालेय कार्यक्रमांचे यशस्वी नेतृत्व करणे.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B.Ed. Projects Section -->
+    <section id="projects" class="section alt-bg">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Coursework · प्रात्यक्षिके</span>
+                <h2 class="section-title">
+                    B.Ed. Subjects Practicals &amp; Projects
+                    <span class="section-title-mr">बी.एड. विषय प्रात्यक्षिके आणि प्रकल्प</span>
+                </h2>
+                <p class="subtitle-text">Interactive Subject Showcase / परस्पर संवादी विषय प्रात्यक्षिके आणि प्रकल्प प्रदर्शन</p>
+            </div>
+
+            <div class="status-badge-wrap">
+                <div class="status-badge">
+                    <span>🎓</span>
+                    <span>Status: Completed First Year (Semester I &amp; II) / सध्याची स्थिती: प्रथम वर्ष (सत्र १ व सत्र २) पूर्ण</span>
+                </div>
+            </div>
+
+            <!-- B.Ed. Semester Filter Switcher Tabs -->
+            <div class="projects-filters" role="tablist" aria-label="Filter projects by semester">
+                <button type="button" class="semester-btn active" data-semester="sem1">Semester 1 / सत्र १ (101–108)</button>
+                <button type="button" class="semester-btn" data-semester="sem2">Semester 2 / सत्र २ (201–209)</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 101 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-101">Subject 101</span>
+                        <h3>१०१ बाल्यअवस्था व विकास</h3>
+                        <p class="project-en-subtitle">Childhood & Development</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_101')" role="button" tabindex="0" aria-label="Open १०१ बाल्यअवस्था व विकास">
+                            <img src="project_101/page_1.webp" alt="Project 101 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            This project explores childhood psychological growth, environmental influences, and developmental milestones.
+                            <span class="project-summary-mr">बालकांच्या मानसशास्त्रीय विकास प्रक्रिया, विविध टप्पे आणि परिसराचा त्यांच्यावर होणारा प्रभाव या विषयाचा सविस्तर अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_101')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_101) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>विकास आणि वाढ यांमधील फरक समजून घेणे. (Understand difference between growth and development.)</li><li>बाल्यावस्था आणि कुमारवस्थेतील शारीरिक, सामाजिक, मानसिक व भावनिक वैशिष्ट्ये समजून घेणे. (Understand characteristics of childhood and adolescence stages.)</li><li>विकास प्रक्रियेवर प्रभाव पाडणारे घटक आणि कौटुंबिक व सामाजिक पर्यावरणाची भूमिका अभ्यासणे. (Study factors affecting development and the role of family and social environments.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>वाढ व विकास संकल्पना आणि सिद्धांत (Concepts and Principles of Growth and Development)</li><li>बालपणाचे टप्पे व विविध विकास पैलू (Stages of Childhood and Development Aspects)</li><li>कुमारवस्थेतील आव्हाने आणि शिक्षकाची भूमिका (Adolescence: Challenges and Teacher&#x27;s Role)</li><li>पियाजे आणि कोहलबर्गचे सिद्धांत (Piaget &amp; Kohlberg&#x27;s Theories of Development)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>विशिष्ट वयाच्या बालकाच्या विविध विकासात्मक पैलूंचे निरीक्षण करणे व अहवाल लिहीणे. (Observing developmental aspects of a child and writing a report.)</li><li>कुमारवस्थेतील मुलांच्या समस्या जाणून घेण्यासाठी मुलाखत तंत्राचा वापर. (Using interview technique to understand adolescence problems.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> विद्यार्थ्यांच्या मानसिक आणि भावनिक बदलांना अचूक समजून घेऊन त्यानुसार सकारात्मक अध्यापन करण्यास हा विषय शिक्षकाला सक्षम करतो. (Enables teachers to understand students&#x27; mental and emotional changes for effective positive instruction.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 102 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-102">Subject 102</span>
+                        <h3>१०२ समकालीन भारतीय शिक्षण लिंगभाव आणि समाज</h3>
+                        <p class="project-en-subtitle">Contemporary Education</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_102')" role="button" tabindex="0" aria-label="Open १०२ समकालीन भारतीय शिक्षण लिंगभाव आणि समाज">
+                            <img src="project_102/page_1.webp" alt="Project 102 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Investigates gender sensitivity, historical contexts, social reform contributions, and academic policies in India.
+                            <span class="project-summary-mr">समकालीन भारतातील शिक्षण व्यवस्था, लिंगभाव संवेदनशीलता, समाजसुधारकांचे योगदान आणि धोरणात्मक चौकटीचा सखोल अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_102')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_102) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>भारतीय शिक्षण व्यवस्थेचा ऐतिहासिक आणि समकालीन संदर्भ समजून घेणे. (Understand the historical and contemporary context of Indian education.)</li><li>शिक्षणाशी संबंधित घटनात्मक तरतुदी आणि मानवाधिकार अभ्यासणे. (Study constitutional provisions and human rights related to education.)</li><li>लिंगभाव, जात आणि सामाजिक विषमता या विषयी संवेदनशीलता विकसित करणे. (Develop sensitivity towards gender, caste, and social inequalities.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>स्वातंत्र्यपूर्व व स्वांतत्र्योत्तर काळातील भारतीय शिक्षण (Pre and Post Independence Indian Education)</li><li>शिक्षणाचा हक्क (RTE २००९) आणि घटनात्मक मूल्ये (Right to Education &amp; Constitutional Values)</li><li>लिंगभाव समानता आणि शाळा सहसंबंध (Gender Equality and School Relations)</li><li>सामाजिक विविधता आणि सर्वसमावेशक शिक्षण (Social Diversity and Inclusive Education)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>शालेय पाठ्यपुस्तकांमधील लिंगभाव प्रतिनिधित्वाचे चिकित्सक विश्लेषण. (Critical analysis of gender representation in school textbooks.)</li><li>वंचित घटकातील विद्यार्थ्यांच्या शैक्षणिक समस्यांविषयी गृहभेटीचा अहवाल. (Home visit report on educational issues of underprivileged students.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> समाजात समानता, लोकशाही मूल्ये आणि सामाजिक न्याय प्रस्थापित करण्यासाठी शिक्षकाची नैतिक भूमिका स्पष्ट करतो. (Clarifies the moral role of teachers in establishing equality, democratic values, and social justice.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 103 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-103">Subject 103</span>
+                        <h3>१०३ शालेय शिस्त आणि विषयाचे आकलन</h3>
+                        <p class="project-en-subtitle">Discipline & Understanding</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_103')" role="button" tabindex="0" aria-label="Open १०३ शालेय शिस्त आणि विषयाचे आकलन">
+                            <img src="project_103/page_1.webp" alt="Project 103 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Analyzes classroom management techniques, instructional designs, and methodologies for deep subject comprehension.
+                            <span class="project-summary-mr">शालेय शिस्तीची संकल्पना, वर्गातील आंतरक्रियांचे नियोजन आणि शालेय विषयांचे सखोल आकलन निर्माण करण्याच्या अध्यापन पद्धती.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_103')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_103) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>ज्ञान आणि विद्याशाखांची संरचना व विकास समजून घेणे. (Understand the structure and development of knowledge and academic disciplines.)</li><li>शालेय अभ्यासक्रम आणि विषयांचे महत्त्व चिकित्सकपणे अभ्यासणे. (Critically study the importance of school curriculum and subjects.)</li><li>अभ्यासक्रम निवडीमागील निकष आणि अध्यापनशास्त्रीय गरज समजून घेणे. (Understand criteria for curriculum design and pedagogical needs.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>ज्ञान आणि विद्याशाखा: संकल्पना व वर्गीकरण (Knowledge and Disciplines: Concept &amp; Classification)</li><li>शालेय अभ्यासक्रम रचना व सिद्धांत (School Curriculum: Design &amp; Theory)</li><li>शालेय विषयांचे परस्परसंबंध (Interdisciplinary Approach in School Subjects)</li><li>विद्याशाखांचा उदय आणि सामाजिक संदर्भ (Emergence of Disciplines and Social Context)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>कोणत्याही एका शालेय विषयाच्या अभ्यासक्रमाचे विश्लेषण व चिकित्सक पुनरावलोकन. (Critical analysis and review of any school subject curriculum.)</li><li>माध्यमिक स्तरावरील अभ्यासक्रमात आंतरविद्याशाखीय घटकांचा शोध घेणे. (Identifying interdisciplinary elements in secondary curriculum.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> शिक्षकाला विषयांच्या मर्यादांच्या पलीकडे जाऊन सखोल ज्ञानरचनावादी पद्धतीने अध्यापन करण्याचे मार्गदर्शन मिळते. (Guides teachers to move beyond subject boundaries and instruct with constructivist pedagogy.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 104 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-104">Subject 104</span>
+                        <h3>१०४ शालेय विषयाचे अध्यापनशास्त्र</h3>
+                        <p class="project-en-subtitle">Pedagogy of School Subject</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_104')" role="button" tabindex="0" aria-label="Open १०४ शालेय विषयाचे अध्यापनशास्त्र">
+                            <img src="project_104/page_1.webp" alt="Project 104 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Deals with methodologies, teaching strategies, curriculum planning, and evaluation methods for school subjects.
+                            <span class="project-summary-mr">शालेय विषयांच्या अध्यापन पद्धती, अध्यापन कौशल्ये, शैक्षणिक नियोजन आणि मूल्यमापन प्रक्रिया या घटकांचा सविस्तर अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_104')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_104) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>गणिताचे स्वरूप, महत्त्व आणि इतिहास समजून घेणे. (Understand the nature, scope, and history of Mathematics.)</li><li>गणिताच्या विविध अध्यापन पद्धती व तंत्रे आत्मसात करणे. (Master various methods and techniques of teaching Mathematics.)</li><li>गणिताचे पाठनियोजन व मूल्यमापनाचे तंत्र विकसित करणे. (Develop lesson planning and evaluation techniques for Mathematics.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>गणिताचे स्वरूप व मूल्ये (Nature and Values of Mathematics)</li><li>अध्यापन पद्धती: आगमन-निगमन, पृथक्करण-संश्लेषण, प्रकल्प (Methods: Inductive-Deductive, Analytic-Synthetic, Project)</li><li>पाठनियोजन, घटक नियोजन व वार्षिक नियोजन (Lesson, Unit, and Annual Planning)</li><li>गणितातील शैक्षणिक साधने आणि आधुनिक मूल्यमापन (Instructional Aids and Modern Evaluation)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>गणितातील विविध उपकरणांवर आधारित ५ पाठांचे सविस्तर नियोजन तयार करणे. (Detailed planning of 5 lesson plans based on math equipment.)</li><li>गणितीय मनोरंजक खेळ आणि कोडी यांवर आधारित एक उपक्रम अहवाल तयार करणे. (Designing activity report based on math games and puzzles.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> गणितासारखा कठीण विषय सोपा, रंजक आणि दैनंदिन जीवनाशी जोडून कृतीशील पद्धतीने कसा शिकवावा हे शिकवतो. (Teaches how to make abstract math concrete, fun, and linked to daily life through activity-based learning.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 105 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-105">Subject 105</span>
+                        <h3>१०५ मायक्रो टीचिंग इंटिग्रेशन लेसन अँड सिमुलेशन लेसन</h3>
+                        <p class="project-en-subtitle">Micro-Teaching & Lessons</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_105')" role="button" tabindex="0" aria-label="Open १०५ मायक्रो टीचिंग इंटिग्रेशन लेसन अँड सिमुलेशन लेसन">
+                            <img src="project_105/page_1.webp" alt="Project 105 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Contains records of micro-teaching skills, integration lessons, and simulated teaching session planning and evaluations.
+                            <span class="project-summary-mr">मायक्रो-टीचिंग (सूक्ष्म अध्यापन) कौशल्ये, एकात्मिक पाठ आणि सिम्युलेशन (आभासी) पाठांचे नियोजन व मूल्यमापन नोंदी.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_105')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_105) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>अध्यापनाची मूलभूत कौशल्ये (उदा. स्पष्टीकरण, उद्दीपन बदल, फळालेखन) आत्मसात करणे. (Master core teaching skills like Explanation, Stimulus Variation, Blackboard Writing.)</li><li>विविध अध्यापन कौशल्यांचे यशस्वी एकत्रीकरण करणे शिकणे. (Learn successful integration of different teaching skills.)</li><li>आभासी व वर्ग अध्यापनाद्वारे आत्मविश्वास वाढवणे. (Build self-confidence through simulated and actual teaching.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>सूक्ष्म-अध्यापन चक्र आणि पायऱ्या (Micro-Teaching Cycle and Steps)</li><li>६ अध्यापन कौशल्ये: गृहपाठ, स्पष्टीकरण, प्रश्नकौशल्य, उद्दीपन बदल, फळालेखन, दृढीकरण (6 Core Skills)</li><li>एकात्मिक पाठ आणि अध्यापन सराव (Integration Lessons and Practice)</li><li>सिमुलेशन पाठ आणि प्रतिपुष्टी पद्धती (Simulation Lessons and Feedback Mechanism)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>६ अध्यापन कौशल्यांचे सूक्ष्म पाठनियोजन आणि वर्ग सादरीकरण अहवाल. (Micro-lesson plans and reports of 6 teaching skills.)</li><li>२ एकात्मिक पाठ आणि ४ सिमुलेशन पाठांचे नियोजन व सादरीकरण अहवाल. (Planning and presentation reports of 2 integration and 4 simulation lessons.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> हा विषय एका शिकाऊ शिक्षकाला प्रत्यक्ष वर्गात उभे राहण्याचा आत्मविश्वास आणि उत्तम सादरीकरण कौशल्य देणारा पाया आहे. (A fundamental pillar that gives trainee teachers the confidence and presentation skills required in actual classrooms.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 106 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-106">Subject 106</span>
+                        <h3>१०६ आशय वाचन आणि चिंतन</h3>
+                        <p class="project-en-subtitle">Reading & Reflection</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_106')" role="button" tabindex="0" aria-label="Open १०६ आशय वाचन आणि चिंतन">
+                            <img src="project_106/page_1.webp" alt="Project 106 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Focuses on critical reading skills, reflective thinking, review writing, and conceptual analyses of various educational texts.
+                            <span class="project-summary-mr">विविध शैक्षणिक साहित्याचे विश्लेषणात्मक वाचन, त्यावर आधारित स्व-चिंतन, आणि समीक्षात्मक लेखनाचा सखोल अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_106')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_106) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>वाचनाची कौशल्ये (जलद वाचन, सखोल वाचन) विकसित करणे. (Develop reading skills: skimming, scanning, critical reading.)</li><li>शैक्षणिक साहित्याचे चिकित्सक वाचन आणि चिंतन करण्याची क्षमता वाढवणे. (Enhance capacity for critical reading and reflection on educational literature.)</li><li>विचार आणि भावना लेखनाद्वारे स्पष्टपणे व्यक्त करणे. (Express thoughts and feelings clearly through writing.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>वाचनाचे प्रकार आणि तंत्रे (Types and Techniques of Reading)</li><li>मजकुराचे विश्लेषण, सारांश आणि मुख्य संकल्पना शोधणे (Text Analysis and Summarization)</li><li>शैक्षणिक आणि चिंतनात्मक साहित्याचे वाचन (Reading of Educational and Reflective Texts)</li><li>चिंतनशील अहवाल लेखन पद्धती (Reflective Report Writing Methodology)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>एखाद्या शैक्षणिक किंवा समाजसुधारकाच्या आत्मचरित्राचे वाचन करून त्यावर चिंतन अहवाल तयार करणे. (Reading a biography of an educator/social reformer and preparing a reflective report.)</li><li>विविध संशोधन लेख किंवा वर्तमानपत्रीय शैक्षणिक लेखांचे वाचन आणि सारांश लेखन. (Reading and summarizing research articles or educational columns.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> शिक्षकाची वाचनसंस्कृती वृद्धिंगत करून त्याला चिकित्सक विचारवंत आणि सर्जनशील वाचक बनवण्यास मदत करतो. (Nurtures a teacher&#x27;s reading habits to make them a critical thinker and a creative reader.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 107 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-107">Subject 107</span>
+                        <h3>१०७ योगा शिक्षण</h3>
+                        <p class="project-en-subtitle">Yoga Education</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_107')" role="button" tabindex="0" aria-label="Open १०७ योगा शिक्षण">
+                            <img src="project_107/page_1.webp" alt="Project 107 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Covers principles of yoga, pranayama, asanas, wellness, physical health, and integrating yoga into school curriculum.
+                            <span class="project-summary-mr">योगशास्त्राची मूलतत्त्वे, प्राणायाम, विविध आसनांचे प्रात्यक्षिक, शारीरिक व मानसिक आरोग्य संवर्धन, आणि शालेय योगा शिक्षण.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_107')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_107) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>योगशास्त्राचा प्राचीन इतिहास, तत्वज्ञान आणि अष्टांग योग समजून घेणे. (Understand ancient history, philosophy, and Ashtanga Yoga.)</li><li>विविध आसने, प्राणायाम आणि शुद्धीक्रियांची प्रत्यक्ष माहिती व सराव करणे. (Learn and practice various Asanas, Pranayama, and Shatkarmas.)</li><li>शालेय स्तरावर विद्यार्थ्यांमध्ये शारीरिक व मानसिक आरोग्य संवर्धनाचे महत्त्व रुजवणे. (Promote physical and mental health values among school students.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>योग संकल्पना, इतिहास आणि पतंजली योगसूत्र (Yoga Concept, History, and Patanjali Yoga Sutra)</li><li>अष्टांग योग: यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान, समाधी (Ashtanga Yoga Steps)</li><li>आरोग्य संवर्धन आणि योगाद्वारे ताणतणाव व्यवस्थापन (Health Promotion and Stress Management through Yoga)</li><li>योगासने आणि प्राणायाम पद्धती व खबरदारी (Yoga Asanas &amp; Pranayama Techniques)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>प्रमुख आसने (उदा. ताडासन, भुजंगासन, वज्रासन) आणि प्राणायाम (उदा. अनुलोम-विलोम, कपालभाती) सराव अहवाल. (Practice report on major Asanas and Pranayama.)</li><li>शाळेत जागतिक योग दिन साजरा करण्यासाठी नियोजनाचा आराखडा तयार करणे. (Creating a planning layout for World Yoga Day celebration in schools.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> निरोगी शरीरातच निरोगी मन वास करते; शिक्षकाच्या आणि विद्यार्थ्यांच्या सर्वांगीण शारीरिक-मानसिक विकासासाठी अत्यंत महत्त्वाचा विषय. (Healthy body houses a healthy mind; vital for holistic development of teachers and students alike.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 108 -->
+                <article class="project-card" data-semester="sem1">
+                    <div>
+                        <span class="project-badge badge-108">Subject 108</span>
+                        <h3>१०८ स्वजाणीव</h3>
+                        <p class="project-en-subtitle">Understanding of Self</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_108')" role="button" tabindex="0" aria-label="Open १०८ स्वजाणीव">
+                            <img src="project_108/page_1.webp" alt="Project 108 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Explores self-awareness, identity construction, professional ethics, personal values, and emotional intelligence development.
+                            <span class="project-summary-mr">स्वतःची क्षमता आणि मर्यादा समजून घेणे, भावनिक बुद्धिमत्ता, व्यावसायिक मूल्ये, आणि शिक्षकांच्या व्यक्तिमत्त्व विकासाचा सविस्तर अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_108')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_108) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>स्वतःच्या क्षमता, बलस्थाने आणि कमतरता याविषयी स्वजाणीव (Self-Awareness) निर्माण करणे. (Develop self-awareness of one&#x27;s own potentials, strengths, and weaknesses.)</li><li>भावनिक बुद्धिमत्ता, ताणतणाव व्यवस्थापन आणि संप्रेषण कौशल्ये वाढवणे. (Enhance emotional intelligence, stress management, and communication skills.)</li><li>शिक्षकीय व्यावसायिक नीतिमत्ता आणि मूल्ये विकसित करणे. (Develop professional ethics and moral values in teaching.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>स्व-संकल्पना, स्व-आदर आणि आत्म-विश्वास (Self-Concept, Self-Esteem, and Confidence)</li><li>भावनिक बुद्धिमत्ता आणि भावनांचे नियमन (Emotional Intelligence &amp; Regulation)</li><li>संवाद कौशल्ये, सुसंवाद आणि संघर्ष निवारण (Communication, Empathy, and Conflict Resolution)</li><li>शिक्षकाची स्व-जाणीव आणि व्यावसायिक नीतिमत्ता (Teacher&#x27;s Self-Reflection &amp; Professional Ethics)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>स्वतःचे स्व-विश्लेषण (SWOT Analysis - बलस्थाने, कमतरता, संधी, आव्हाने) अहवाल लिहणे. (Writing a personal SWOT Analysis report.)</li><li>योग, ध्यान किंवा सकारात्मक मानसिक दृष्टिकोन वाढवणाऱ्या उपक्रमावर आधारित चिंतनात्मक अहवाल. (Reflective report on yoga, meditation, or positive mindset activities.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> शिक्षकाला स्वतःच्या भावनांवर ताबा ठेवून विद्यार्थ्यांना अधिक संवेदनशीलतेने व स्नेहाने मार्गदर्शन करण्यास प्रेरित करतो. (Inspires teachers to regulate emotions and guide students with sensitivity, empathy, and affection.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 201 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-201">Subject 201</span>
+                        <h3>२०१ अध्ययन आणि अध्यापन</h3>
+                        <p class="project-en-subtitle">Learning And Teaching</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_201')" role="button" tabindex="0" aria-label="Open २०१ अध्ययन आणि अध्यापन">
+                            <img src="project_201/page_1.webp" alt="Project 201 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Explores pedagogical methodologies, cognitive growth theories, and instructional skills for engaging classrooms.
+                            <span class="project-summary-mr">अध्यापन शास्त्र, बोधात्मक विकास प्रक्रिया, अध्ययन सिद्धांत आणि वर्गातील अध्यापन कौशल्यांचा सखोल अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_201')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_201) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>अध्ययन प्रक्रिया व विविध सिद्धांत समजून घेणे. (Understand the process of learning and various learning theories.)</li><li>अध्ययनार्थीच्या वैविध्यपूर्ण गरजा व त्यांच्या विविधतेचा आदर करणे. (Respect the diverse needs and individual differences of learners.)</li><li>अध्यापन नियोजन, अध्यापनाच्या विविध पद्धती आणि तंत्रे प्रभावीपणे वापरणे. (Effectively plan and implement various methods, strategies, and techniques of teaching.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>अध्ययनाचे स्वरूप, प्रक्रिया आणि घटक (Nature, Process, and Factors of Learning)</li><li>अध्ययनाचे वर्तनावादी, बोधात्मक आणि समाज-रचनावादी सिद्धांत (Behaviorist, Cognitive, and Social-Constructivist Theories)</li><li>अध्यापनाचे नियोजन, प्रतिमाने आणि अध्यापन कौशल्ये (Teaching Models, Planning, and Instructional Skills)</li><li>अध्ययनार्थी मधील वैयक्तिक भिन्नता आणि सर्वसमावेशक वर्गखोली (Individual Differences and Inclusive Classroom)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>एखाद्या कठीण संकल्पनेच्या अध्यापनासाठी रंजक खेळ किंवा अध्यापन साहित्याची निर्मिती. (Designing games or educational materials to teach a complex mathematical/scientific concept.)</li><li>विद्यार्थ्यांच्या विविध अध्ययन शैलींचा अभ्यास करणारा अहवाल तयार करणे. (Conducting a study and writing a report on students&#x27; diverse learning styles.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> विद्यार्थ्यांच्या अध्ययन क्षमतांचा सखोल अभ्यास करून वर्गखोलीत रंजक, कृतीशील आणि सर्वसमावेशक अध्यापन करण्यासाठी शिक्षकाला सिद्ध करतो. (Equips teachers to design engaging, active, and inclusive classroom learning experiences based on a deep understanding of student capabilities.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 202 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-202">Subject 202</span>
+                        <h3>२०२ अध्ययनासाठी मूल्यमापन व मूल्यनिर्धारण</h3>
+                        <p class="project-en-subtitle">Assessment and Evaluation for Learning</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_202')" role="button" tabindex="0" aria-label="Open २०२ अध्ययनासाठी मूल्यमापन व मूल्यनिर्धारण">
+                            <img src="project_202/page_1.webp" alt="Project 202 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Covers measurement scales, formative feedback systems, rubrics design, and statistical data analysis in education.
+                            <span class="project-summary-mr">शैक्षणिक मूल्यमापन पद्धती, आकारिक मूल्यनिर्धारण, संकलित चाचण्या आणि गुणांच्या सांख्यिकीय विश्लेषणाचा अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_202')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_202) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>मापन, मूल्यनिर्धारण आणि मूल्यमापन यांमधील फरक स्पष्ट करणे. (Differentiate between measurement, assessment, and evaluation.)</li><li>आकारिक व संकलित मूल्यमापनाचे तंत्रे विकसित करणे. (Develop techniques for Formative and Summative assessment.)</li><li>मूल्यमापनाची आधुनिक तंत्रे जसे की रुब्रिक्स आणि पोर्टफोलिओ वापरणे. (Utilize modern evaluation tools like Rubrics and Portfolios.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>मूल्यमापन आणि मूल्यनिर्धारण संकल्पना (Concepts of Assessment, Evaluation, and Measurement)</li><li>आकारिक (Formative) आणि संकलित (Summative) मूल्यमापन (Formative and Summative Evaluation)</li><li>मूल्यमापनाची साधने व तंत्रे - चाचण्या, रुब्रिक्स आणि निरीक्षण (Tools and Techniques of Assessment: Tests, Rubrics, and Observation)</li><li>गुणात्मक व सांख्यिकीय विश्लेषण - गुण विभागणी व आलेख (Quantitative &amp; Statistical Analysis of Test Scores: Mean, Median, and Graphs)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>शालेय विद्यार्थ्यांसाठी एक नमुना सराव चाचणी प्रश्नपत्रिका आणि गुणदान योजना (Blue Print) तयार करणे. (Designing a model unit test question paper along with a blueprint and marking scheme.)</li><li>वर्ग चाचणीच्या गुणांचे सांख्यिकीय विश्लेषण व आलेख अहवाल तयार करणे. (Statistical analysis and graphical representation of class test marks.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> केवळ परीक्षा घेणे नव्हे, तर मूल्यमापनाद्वारे विद्यार्थ्यांच्या प्रगतीचा माग काढून त्यांच्या अध्ययनात सुधारणा कशी करावी, याचे शास्त्रशुद्ध प्रशिक्षण देते. (Goes beyond traditional exams to provide scientific training on using feedback and diagnostic assessment to enhance student learning.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 203 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-203">Subject 203</span>
+                        <h3>२०३ शिक्षणातील भारतीय ज्ञान प्रणाली</h3>
+                        <p class="project-en-subtitle">Indian Knowledge Systems In Education</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_203')" role="button" tabindex="0" aria-label="Open २०३ शिक्षणातील भारतीय ज्ञान प्रणाली">
+                            <img src="project_203/page_1.webp" alt="Project 203 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Introduces foundational ancient Indian philosophies, historical centers of learning, and scientific heritage.
+                            <span class="project-summary-mr">प्राचीन भारतीय तत्त्वज्ञान, गुरुकुल शिक्षण पद्धती, तसेच गणित व विज्ञानातील भारताच्या ऐतिहासिक योगदानाचा अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_203')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_203) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>प्राचीन भारतीय शिक्षण पद्धती आणि तिचे तत्वज्ञान समजून घेणे. (Understand ancient Indian educational philosophies and traditions.)</li><li>गणितातील आणि विज्ञानातील भारतीय वारसा व योगदान अभ्यासणे. (Study India&#x27;s contribution and heritage in Mathematics and Sciences.)</li><li>NEP २०२० च्या अनुषंगाने वर्गात भारतीय ज्ञान प्रणालीचे एकात्मिकरण करणे. (Integrate Indian Knowledge Systems (IKS) into modern pedagogy aligned with NEP 2020.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>भारतीय ज्ञान प्रणालीची संकल्पना आणि इतिहास (Concept, Characteristics, and Historical Evolution of IKS)</li><li>प्राचीन शिक्षण केंद्रे - तक्षशिला, नालंदा आणि गुरुकुल पद्धती (Ancient Educational Centers: Gurukul, Takshashila, and Nalanda)</li><li>गणितातील व खगोलशास्त्रातील भारतीय योगदान (India&#x27;s Contributions to Mathematics (e.g. zero, Vedic math) and Astronomy)</li><li>आरोग्य, योग, पर्यावरण संवर्धन आणि मूल्याधारित शिक्षण (Traditional Health Systems (Ayurveda), Ecology, and Value-Based Education)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>वैदिक गणितातील (Vedic Mathematics) काही प्रमुख सूत्रांचा अभ्यास व त्यांच्या अध्यापनाचा शालेय पाठ तयार करणे. (Studying Vedic Math principles and preparing a lesson plan for school classrooms.)</li><li>प्राचीन शिक्षण पद्धती आणि आधुनिक शिक्षण पद्धती यांमधील मूल्यांवर आधारित तुलनात्मक प्रकल्प. (A comparative project on values between ancient gurukul systems and modern schooling.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> विद्यार्थ्यांमध्ये आपल्या समृद्ध ऐतिहासिक वारशाविषयी अभिमान निर्माण करून आधुनिक वैज्ञानिक दृष्टिकोनाला भारतीय जीवनमूल्यांची जोड देणारा सुजाण नागरिक घडवण्यास मदत करतो. (Nurtures global citizens by blending rich ancient Indian heritage with modern scientific temper and life values.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 204 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-204">Subject 204</span>
+                        <h3>२०४ अध्यापन सक्षमता २: सराव पाठ</h3>
+                        <p class="project-en-subtitle">Teaching Competency II: Practice Lesson</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_204')" role="button" tabindex="0" aria-label="Open २०४ अध्यापन सक्षमता २: सराव पाठ">
+                            <img src="project_204/page_1.webp" alt="Project 204 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Practical secondary school classroom lessons and teaching strategies delivered under academic supervision.
+                            <span class="project-summary-mr">माध्यमिक शाळांमध्ये घेतलेले प्रत्यक्ष वर्ग अध्यापन आणि अध्यापन कौशल्यांचे यशस्वी सादरीकरण व नोंदी.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_204')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_204) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>प्रत्यक्ष शालेय वर्गात आत्मविश्वासपूर्वक अध्यापन करणे. (Instruct school classrooms with confidence in real school environments.)</li><li>गणिताचे व इतर अध्यापन विषयांचे उत्कृष्ट पाठ टाचण (Lesson Plan) तयार करणे. (Design excellent and structured lesson plans for school subjects.)</li><li>विविध अध्यापन कौशल्ये, साधने आणि मूल्यमापन तंत्रे प्रत्यक्ष वर्गात राबवणे. (Execute various teaching skills, aids, and evaluation techniques in class.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>शालेय पाठ टाचण रचना आणि पायऱ्या (Syllabus and Format of Practice Lesson Plans)</li><li>विविध शैक्षणिक साधनांचे नियोजन व प्रत्यक्ष वापर (Planning and Utilization of Teaching Learning Materials (TLMs))</li><li>वर्गातील शिस्त, वेळ व्यवस्थापन आणि विद्यार्थ्यांची वर्ग सहभागिता (Classroom Discipline, Time Management, and Student Participation)</li><li>वर्गातील मूल्यमापन आणि पाठाचे आत्मपरीक्षण अहवाल (Classroom Assessment and Reflective Self-Evaluation of lessons)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>प्रत्यक्ष माध्यमिक शाळेमध्ये जाऊन विविध विषयांचे एकूण १२ ते १५ पाठ यशस्वीरित्या घेणे व त्यांचा सविस्तर अहवाल तयार करणे. (Successfully delivering 12-15 practice lessons in real secondary schools and compiling a detailed reflective report folder.)</li><li>पाठाच्या सादरीकरणाचे मार्गदर्शक शिक्षकांद्वारे मूल्यमापन आणि स्वाक्षरीकृत नोंदी. (Evaluations and signed feedback reports from cooperative school mentors.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> शिकाऊ शिक्षकाला प्रत्यक्ष शालेय वातावरणात उभे करून अध्यापनाचे कौशल्य समृद्ध करणारा आणि एक खरा शिक्षक घडवणारा अत्यंत महत्त्वाचा टप्पा. (The foundational practical stage that transforms a trainee teacher into a professional instructor through hands-on teaching experience.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 205 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-205">Subject 205</span>
+                        <h3>२०५ अध्यापन सक्षमता ३: छात्रसेवाकाळ / इंटर्नशिप</h3>
+                        <p class="project-en-subtitle">Teaching Competency III: Internship</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_205')" role="button" tabindex="0" aria-label="Open २०५ अध्यापन सक्षमता ३: छात्रसेवाकाळ / इंटर्नशिप">
+                            <img src="project_205/page_1.webp" alt="Project 205 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Comprehensive full-time secondary school internship logbook, record maintenance, and administration duties.
+                            <span class="project-summary-mr">शालेय दैनंदिन कामकाजाचा सहभाग, सहशालेय उपक्रम आयोजन, शाळा दप्तर व्यवस्थापन आणि प्रशासकीय अनुभव डायरी.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_205')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_205) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>संपूर्ण शालेय कामकाजाचा अनुभव (Internship) मिळवणे. (Gain comprehensive and holistic experience of school administration and daily duties.)</li><li>सहशालेय उपक्रम, परीक्षा काम आणि दप्तर व्यवस्थापन प्रत्यक्ष करणे. (Manage co-curricular activities, exam administration, and official registers.)</li><li>शाळेतील विविध घटकांशी संवाद आणि समन्वय कौशल्ये विकसित करणे. (Develop professional communication and coordination skills with school stakeholders.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>छात्रसेवाकाळातील भूमिका आणि जबाबदाऱ्या (Roles and Responsibilities during School Internship)</li><li>सहशालेय व सांस्कृतिक उपक्रमांचे आयोजन (Organizing Co-curricular and Cultural Events)</li><li>शाळेतील विविध अभिलेख (Registers), दप्तर आणि निकालांचे व्यवस्थापन (Maintenance of School Records, Progress Cards, and registers)</li><li>पालक सभा, शाळा व्यवस्थापन समिती (SMC) आणि शालेय परिसराचे निरीक्षण (Parent Meetings, SMC, and School Infrastructure Studies)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>माध्यमिक शाळेत ४ ते ८ आठवड्यांचा छात्रसेवाकाळ (Internship) पूर्ण करणे. (Completing a 4-8 week continuous internship in a secondary school.)</li><li>सहशालेय उपक्रमांचा सविस्तर अहवाल आणि शाळेच्या दैनंदिन कामकाजाची दैनंदिनी (Internship Diary) लिहिणे. (Compiling daily reflective logs and a comprehensive report on organizing co-curricular school activities.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> शिक्षकाला केवळ वर्गापुरता मर्यादित न ठेवता, संपूर्ण शालेय प्रशासनाचे, उपक्रमांचे आणि दप्तर व्यवस्थापनाचे परिपूर्ण व्यावसायिक भान देणारा अनुभव. (Immersive full-time training that gives teachers a complete grasp of school administration, co-curricular planning, and leadership.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 206 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-206">Subject 206</span>
+                        <h3>२०६ व्यावसायिक क्षमता वाढवणे (EPC)</h3>
+                        <p class="project-en-subtitle">Enhancing Professional Capacities (EPC)</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_206')" role="button" tabindex="0" aria-label="Open २०६ व्यावसायिक क्षमता वाढवणे (EPC)">
+                            <img src="project_206/page_1.webp" alt="Project 206 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Covers event planning, execution and management skills, alongside digital learning tools and SWAYAM/DIKSHA initiatives.
+                            <span class="project-summary-mr">शैक्षणिक कार्यक्रम नियोजन, संघटन आणि व्यवस्थापनाचे कौशल्य, तसेच विविध राष्ट्रीय डिजिटल शैक्षणिक व्यासपीठांचा अभ्यास.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_206')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_206) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>शैक्षणिक कार्यक्रम व्यवस्थापनाची संकल्पना आणि महत्त्व समजून घेणे. (Understand the concept and importance of educational event management.)</li><li>शैक्षणिक कार्यक्रमांच्या नियोजनाचे, अंमलबजावणीचे आणि मूल्यमापनाचे कौशल्य विकसित करणे. (Develop the skills of planning, executing, and evaluating educational events.)</li><li>भारतातील विविध डिजिटल शैक्षणिक उपक्रमांचा अभ्यास करणे. (Study various digital initiatives in Indian education like SWAYAM, DIKSHA, and NPTEL.)</li><li>डिजिटल प्लॅटफॉर्म्स आणि ई-लर्निंग साधनांचा प्रभावी वापर करण्याचे कौशल्य आत्मसात करणे. (Acquire skills in utilizing digital platforms and e-learning resources effectively.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>शैक्षणिक कार्यक्रम व्यवस्थापनाची संकल्पना (Concept of Educational Event Management)</li><li>कार्यक्रमाचे नियोजन, अंमलबजावणी आणि मूल्यमापन (Planning, Execution, and Evaluation of Educational Events)</li><li>भारतातील डिजिटल शैक्षणिक उपक्रम (Digital Initiatives in Indian Education - SWAYAM, DIKSHA, NPTEL, etc.)</li><li>ई-पोर्टफोलिओ आणि डिजिटल अध्यापन साधने (E-Portfolio and Digital Learning Tools)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>एका शैक्षणिक कार्यक्रमाचे (प्रदर्शन, परिसंवाद, कार्यशाळा किंवा सांस्कृतिक कार्यक्रम) सविस्तर नियोजन, आयोजन व अहवाल लेखन करणे. (Planning, organizing, and writing a detailed report on an educational event.)</li><li>डिजिटल उपक्रम किंवा ई-अध्ययन साधनाचा (उदा. दीक्षा ॲप, ऑनलाईन प्रमाणपत्र कोर्स) अभ्यास करून चिंतन अहवाल सादर करणे. (Studying a digital initiative or e-learning tool and submitting a reflective report.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> व्यावसायिक क्षमता वाढवण्याकरिता व्यवस्थापकीय कौशल्ये आणि आधुनिक डिजिटल शैक्षणिक उपक्रमांचे प्रत्यक्ष उपयोजन. (Practical application of managerial skills and modern digital initiatives for professional competency development.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 207 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-207">Subject 207</span>
+                        <h3>२०७ माहिती संप्रेषण तंत्रज्ञानाचा वापर आणि डिजिटल शिक्षण</h3>
+                        <p class="project-en-subtitle">Application of ICT and Digital Learning</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_207')" role="button" tabindex="0" aria-label="Open २०७ माहिती संप्रेषण तंत्रज्ञानाचा वापर आणि डिजिटल शिक्षण">
+                            <img src="project_207/page_1.webp" alt="Project 207 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Explores ICT integration in curriculum, digital presentations, online quiz tools, assessment, and cyber security protocols.
+                            <span class="project-summary-mr">अध्यापन नियोजन आणि मूल्यमापनामध्ये माहिती संप्रेषण तंत्रज्ञानाचा (ICT) आणि विविध डिजिटल साधनांचा प्रभावी वापर.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_207')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_207) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>शिक्षणात माहिती संप्रेषण तंत्रज्ञान (ICT) आणि डिजिटल शिक्षणाची संकल्पना समजून घेणे. (Understand the concepts of ICT and digital learning in education.)</li><li>संगणक हार्डवेअर, सॉफ्टवेअर आणि शैक्षणिक साधनांच्या वापरात प्राविण्य मिळवणे. (Develop proficiency in using computer hardware, software, and educational software.)</li><li>अध्यापन नियोजन, वर्गातील अध्यापन आणि मूल्यमापनात ICT साधनांचा मेळ घालणे. (Integrate ICT tools in lesson planning, classroom teaching, and student assessment.)</li><li>सायबर सुरक्षा, कॉपीराईट कायदे आणि डिजिटल नागरिकत्वाबद्दल जागरूकता निर्माण करणे. (Foster awareness about cyber security, copyright laws, and digital citizenship.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>माहिती संप्रेषण तंत्रज्ञान (ICT) आणि डिजिटल शिक्षणाची ओळख (Introduction to ICT and Digital Learning)</li><li>शैक्षणिक सॉफ्टवेअर आणि ऑफिस टूल्सचा वापर (Using Educational Software and Office Tools)</li><li>तंत्रज्ञान-समृद्ध अध्यापन पद्धती व मूल्यमापन (Technology-integrated Teaching Methods and Assessment)</li><li>सायबर सुरक्षा, कायदे आणि नैतिक वापर (Cyber Security, Intellectual Property, and Ethical Use)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>तंत्रज्ञान-समृद्ध पाठाचे नियोजन करणे आणि डिजिटल अध्यापन साहित्य (सादरीकरण किंवा शैक्षणिक व्हिडिओ) तयार करणे. (Designing a technology-integrated lesson plan and creating digital learning resources like PPTs or videos.)</li><li>ऑनलाईन मूल्यमापन साधन किंवा चाचणी (Google Forms, Kahoot इ.) तयार करून तिचे गुणात्मक सांख्यिकीय विश्लेषण करणे. (Designing and administering an online assessment test and performing its statistical analysis.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> शिक्षणाचा दर्जा सुधारण्यासाठी आणि अध्यापनात नाविन्यता आणण्यासाठी माहिती संप्रेषण तंत्रज्ञानाचा (ICT) आणि डिजिटल साधनांचा प्रभावी वापर. (Effective integration of Information and Communication Technology (ICT) and digital media to enhance teaching and learning quality.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 208 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-208">Subject 208</span>
+                        <h3>२०८ समुदाय सहभाग आणि पोहोच उपक्रम</h3>
+                        <p class="project-en-subtitle">Community Engagement & Outreach Activities</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_208')" role="button" tabindex="0" aria-label="Open २०८ समुदाय सहभाग आणि पोहोच उपक्रम">
+                            <img src="project_208/page_1.webp" alt="Project 208 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Integrates community-based social campaigns, cleanliness drives, and outreach visits to civic and welfare organizations.
+                            <span class="project-summary-mr">सामाजिक जनजागृती मोहिमा, स्वच्छता अभियान आणि समाजोपयोगी संस्थांना दिलेल्या भेटींचे नियोजन व प्रकल्प अहवाल.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_208')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_208) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>समुदायाची रचना, संसाधने आणि विविध सामाजिक समस्या समजून घेणे. (Understand community structure, resources, and various social issues.)</li><li>सामाजिक समस्या आणि समाजातील दुर्लक्षित घटकांबद्दल संवेदनशीलता विकसित करणे. (Develop sensitivity towards social issues and marginalized sections of society.)</li><li>समुदाय आधारित जनजागृती मोहिमांचे नियोजन आणि अंमलबजावणी करणे. (Plan, organize, and execute community-based awareness campaigns.)</li><li>समुदाय विकासासाठी स्थानिक संस्था, स्वयंसेवी संस्था आणि हितधारकांशी समन्वय साधणे. (Coordinate with local agencies, NGOs, and stakeholders for community development.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>समुदाय सहभागाची संकल्पना आणि महत्त्व (Concept and Importance of Community Engagement)</li><li>शाळा आणि समुदाय संबंध (School-Community Relationship)</li><li>पोहोच उपक्रमांचे नियोजन आणि व्यवस्थापन (Planning and Management of Outreach Activities)</li><li>विविध सामाजिक समस्या आणि जनजागृती (Social Issues and Community Awareness)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>समुदाय आधारित जनजागृती मोहीम (उदा. स्वच्छता अभियान, आरोग्य जनजागृती, साक्षरता मोहीम) आयोजित करून अहवाल सादर करणे. (Organizing a community-based awareness campaign and submitting a reflective report.)</li><li>पोहोच उपक्रमांतर्गत समाजोपयोगी संस्थांना (उदा. अनाथालय, वृद्धाश्रम, विशेष शाळा, किंवा ग्रामीण विकास सर्वेक्षण) भेट देऊन सविस्तर प्रकल्प अहवाल सादर करणे. (Visiting civic/outreach organizations and submitting a detailed project report.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> शिक्षकाला सामाजिक भान देणे, समाजातील विविध घटकांशी संवाद साधणे आणि प्रत्यक्ष कामातून समाज उपयोगी जीवनमूल्ये रुजवणे. (Cultivating social sensitivity and civic responsibility in future teachers through direct community service and engagement.)
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 209 -->
+                <article class="project-card" data-semester="sem2">
+                    <div>
+                        <span class="project-badge badge-209">Subject 209</span>
+                        <h3>२०९ ई-पोर्टफोलिओ आणि तोंडी परीक्षा</h3>
+                        <p class="project-en-subtitle">E-Portfolio and Viva</p>
+
+                        <div class="project-cover-preview" onclick="openProject('project_209')" role="button" tabindex="0" aria-label="Open २०९ ई-पोर्टफोलिओ आणि तोंडी परीक्षा">
+                            <img src="project_209/page_1.webp" alt="Project 209 Cover" loading="lazy">
+                            <div class="cover-overlay">
+                                <span class="overlay-btn">📖 Open Book / उघडा</span>
+                            </div>
+                        </div>
+                        <p class="project-summary">
+                            Systematic compilation of all B.Ed. credentials, practical files, journals, and prep for the final oral exam presentation.
+                            <span class="project-summary-mr">संपूर्ण शैक्षणिक वर्षातील प्रगतीचे, प्रात्यक्षिकांचे आणि सर्जनशील कामाचे सुनियोजित संकलन आणि अंतिम तोंडी परीक्षा अहवाल.</span>
+                        </p>
+                    </div>
+                    <div>
+                        <button type="button" class="project-view-btn" onclick="openProject('project_209')">
+                            <span>📖 Read Subject / विषय वाचा</span>
+                        </button>
+                    </div>
+
+                    <!-- Print-only Curriculum Details (Matched to project_209) -->
+                    <div class="project-print-matter">
+                        <div class="print-block">
+                            <strong>🎯 Objectives / मुख्य उद्दिष्टे:</strong>
+                            <ul><li>संपूर्ण बी.एड. अभ्यासक्रमातील शैक्षणिक आणि प्रात्यक्षिक नोंदींचे पद्धतशीर संकलन करणे. (Systematically organize academic and practical records throughout the B.Ed. program.)</li><li>अध्ययन अनुभवांच्या दस्तऐवजीकरणातून चिंतनशील सरावाची सवय लावणे. (Develop reflective practices through documentation of learning experiences.)</li><li>बी.एड. मधील यश आणि कृतींचे प्रदर्शन करणारा सर्वसमावेशक ई-पोर्टफोलिओ तयार करणे. (Design a comprehensive physical or digital e-portfolio showcasing B.Ed. achievements.)</li><li>अंतिम तोंडी परीक्षेची तयारी करणे आणि शैक्षणिक निष्पत्तींचे सादरीकरण करणे. (Prepare for the final oral examination and present academic outcomes.)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>📚 Syllabus Topics / अभ्यासक्रम घटक:</strong>
+                            <ul><li>ई-पोर्टफोलिओची संकल्पना, महत्त्व आणि रचना (Concept, Importance, and Structure of E-Portfolio)</li><li>शैक्षणिक कामगिरीचे पद्धतशीर दस्तऐवजीकरण (Systematic Documentation of Academic Work)</li><li>स्व-अध्ययन चिंतन आणि निष्पत्ती (Reflective Thinking and Self-Assessment)</li><li>तोंडी परीक्षेचे सादरीकरण आणि कौशल्ये (Viva-Voce Presentation Skills and Preparation)</li></ul>
+                        </div>
+                        <div class="print-block">
+                            <strong>🛠️ Practicals &amp; Projects / प्रात्यक्षिक कार्य:</strong>
+                            <ul><li>सर्व प्रमाणपत्रे, पाठ टाचणे, इंटर्नशिप दैनंदिनी आणि प्रात्यक्षिक अहवाल संकलित करून एक उत्कृष्ट व्यावसायिक ई-पोर्टफोलिओ तयार करणे. (Building and organizing a professional B.Ed. e-portfolio compiling all academic and practical outcomes.)</li><li>अंतिम तोंडी परीक्षेला सामोरे जाणे आणि बाह्य परीक्षकांसमोर आपल्या शैक्षणिक कार्याचे प्रभावी सादरीकरण करणे. (Facing the final viva-voce examination and presenting academic work successfully.)</li></ul>
+                        </div>
+                        <div class="print-takeaway-box">
+                            <strong>💡 Takeaway / विशेष महत्त्व:</strong> संपूर्ण शैक्षणिक वर्षातील प्रगतीचे, प्रात्यक्षिकांचे आणि सर्जनशील कामाचे सुनियोजित संकलन आणि अंतिम तोंडी परीक्षा सादरीकरण. (Elegant documentation of the entire B.Ed. learning journey, including all practicals, co-curricular records, and the final oral exam presentation.)
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practicals Photo Gallery (Both Sem 1 & Sem 2 Always Live) -->
+    <section id="gallery" class="section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Visual Archive · छायाचित्रे</span>
+                <h2 class="section-title">
+                    Practicals Photo Gallery
+                    <span class="section-title-mr">प्रात्यक्षिक कार्याची गॅलरी</span>
+                </h2>
+                <p class="subtitle-text">Both semesters remain live and filterable by activity / दोन्ही सत्रांचे फोटो एकत्रित व फिल्टर करण्यायोग्य</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="gallery-filters" role="tablist" aria-label="Filter gallery by category">
+                <button type="button" class="filter-btn active" data-filter="all">All / सर्व</button>
+                <button type="button" class="filter-btn" data-filter="online-teaching">Online Teaching / ऑनलाईन अध्यापन</button>
+                <button type="button" class="filter-btn" data-filter="classroom-teaching">Classroom &amp; Visits / वर्ग आणि शाळा भेट</button>
+                <button type="button" class="filter-btn" data-filter="tlm">TLM &amp; Activities / शैक्षणिक साहित्य व इतर कृती</button>
+            </div>
+
+            <!-- Semester 1 Gallery -->
+            <div class="semester-section-title">
+                <h3>Semester 1 / सत्र १</h3>
+            </div>
+            <div class="gallery-grid" id="gallery-grid-sem1">
+                <!-- Item 1: Math Presentation Cover (Online Teaching) -->
+                <div class="gallery-item" data-category="online-teaching">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_Images 3_img_1.jpeg" alt="Math Presentation Cover" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">Online Teaching / ऑनलाईन अध्यापन</div>
+                        <div class="gallery-item-title">Math Presentation / गणित अध्यापन स्लाईड</div>
+                        <div class="gallery-item-desc">Digital slide presentation designed for live online Mathematics lectures. / ऑनलाईन गणिताच्या तासासाठी तयार केलेली डिजिटल सादरीकरण स्लाईड.</div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Geometry concept of Ray (Online Teaching) -->
+                <div class="gallery-item" data-category="online-teaching">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_Images 3_img_3.jpeg" alt="Geometry Ray Concept" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">Online Teaching / ऑनलाईन अध्यापन</div>
+                        <div class="gallery-item-title">Geometry: Concept of Ray / किरण भूमिती संकल्पना</div>
+                        <div class="gallery-item-desc">Clear visual representation of a Ray in geometry during interactive math lesson. / भूमिती घटकातील 'किरण' ही संकल्पना स्पष्ट करणारी आकर्षक डिजिटल स्लाईड.</div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Triangle Congruence (Online Teaching) -->
+                <div class="gallery-item" data-category="online-teaching">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_Images 3_img_4.jpeg" alt="Triangle Congruence" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">Online Teaching / ऑनलाईन अध्यापन</div>
+                        <div class="gallery-item-title">Triangle Congruence / त्रिकोणांची एकरूपता</div>
+                        <div class="gallery-item-desc">Interactive presentation slide explaining congruent triangles and their criteria. / त्रिकोणांच्या एकरूपतेच्या कसोट्या स्पष्ट करणारी ऑनलाईन डिजिटल अध्यापन स्लाईड.</div>
+                    </div>
+                </div>
+
+                <!-- Item 4: Math Equations (Online Teaching) -->
+                <div class="gallery-item" data-category="online-teaching">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_Images 3_img_2.jpeg" alt="Mathematical Problems" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">Online Teaching / ऑनलाईन अध्यापन</div>
+                        <div class="gallery-item-title">Mathematical Equations / गणितीय समीकरणे</div>
+                        <div class="gallery-item-desc">B.Ed. presentation slide illustrating mathematical problem-solving steps. / गणितीय समीकरणे आणि ते सोडवण्याच्या पायऱ्या स्पष्ट करणारी अध्यापन स्लाईड.</div>
+                    </div>
+                </div>
+
+                <!-- Item 5: School Visit (Classroom & Visits) -->
+                <div class="gallery-item" data-category="classroom-teaching">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_images 2_img_1.jpeg" alt="B.Ed. School Visit" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">School Visit / शाळा भेट</div>
+                        <div class="gallery-item-title">Teaching-Learning Practical / अध्ययन-अध्यापन प्रात्यक्षिक</div>
+                        <div class="gallery-item-desc">Conducting a teaching-learning practical session during an educational school visit. / शैक्षणिक शाळा भेटीदरम्यान घेतलेला अध्ययन-अध्यापन पद्धतीचा प्रात्यक्षिक तास.</div>
+                    </div>
+                </div>
+
+                <!-- Item 6: First Aid Demonstration (TLM & Activities) -->
+                <div class="gallery-item" data-category="tlm">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_images 2_img_4.jpeg" alt="First Aid Demonstration" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">B.Ed. Activity / बी.एड. प्रात्यक्षिक कृती</div>
+                        <div class="gallery-item-title">First Aid Demonstration / प्रथमोपचार प्रात्यक्षिक</div>
+                        <div class="gallery-item-desc">Demonstrating essential first aid techniques and emergency medical care procedures during B.Ed. training. / बी.एड. प्रशिक्षणादरम्यान आवश्यक प्रथमोपचार पद्धती आणि आपत्कालीन वैद्यकीय उपचारांचे सादरीकरण करताना.</div>
+                    </div>
+                </div>
+
+                <!-- Item 7: Group Session & Cooperative Learning (Classroom Sessions) -->
+                <div class="gallery-item" data-category="classroom-teaching">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_images 2_img_5.jpeg" alt="Interactive Group Session" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">Classroom Session / प्रत्यक्ष वर्ग अध्यापन</div>
+                        <div class="gallery-item-title">Cooperative Learning / परस्परसंवादी गट सत्र</div>
+                        <div class="gallery-item-desc">Leading interactive discussions and cooperative learning among school pupils. / विद्यार्थ्यांमध्ये सहकार्यात्मक अध्ययन आणि गट चर्चेचे नियोजन करताना.</div>
+                    </div>
+                </div>
+
+                <!-- Item 8: Reading & Reflection Classroom (Classroom Sessions) -->
+                <div class="gallery-item" data-category="classroom-teaching">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_First Aid_img_1.jpeg" alt="Reading & Reflection Session" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">Classroom Session / प्रत्यक्ष वर्ग अध्यापन</div>
+                        <div class="gallery-item-title">Reading & Reflection / वाचन आणि चिंतन सत्र</div>
+                        <div class="gallery-item-desc">Presentation and active reading reflections session at the Narayangaon campus. / नारायणगाव कॅम्पसमध्ये आयोजित केलेले वाचन व चिंतन सादरीकरण सत्र.</div>
+                    </div>
+                </div>
+
+                <!-- Item 9: Yoga Session (TLM & Activities) -->
+                <div class="gallery-item" data-category="tlm">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_First Aid_img_8.jpeg" alt="B.Ed. Yoga Session" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">Yoga Session / योगासने सराव तास</div>
+                        <div class="gallery-item-title">B.Ed. Yoga Session / योगासने प्रात्यक्षिक सराव</div>
+                        <div class="gallery-item-desc">B.Ed. physical education practical training session demonstrating active yoga postures. / शारीरिक शिक्षण प्रात्यक्षिकाअंतर्गत योगासने व शारीरिक आरोग्याचा सराव करताना.</div>
+                    </div>
+                </div>
+
+                <!-- Item 10: Group Discussion Session (TLM & Activities) -->
+                <div class="gallery-item" data-category="tlm">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_First Aid_img_3.jpeg" alt="B.Ed. Group Discussion" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">B.Ed. Practical / गट चर्चा सत्र</div>
+                        <div class="gallery-item-title">Cooperative Group Work / सहकार्यात्मक गट चर्चा</div>
+                        <div class="gallery-item-desc">Engaging in peer group discussions and cooperative learning activities during college workshops. / महाविद्यालयीन कार्यशाळेदरम्यान वर्गमित्रांसोबत विविध शैक्षणिक विषयांवर गट चर्चा व देवाणघेवाण करताना.</div>
+                    </div>
+                </div>
+
+                <!-- Item 11: Mathematics Educational Chart (TLM & First Aid) -->
+                <div class="gallery-item" data-category="tlm">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_images_img_1.png" alt="Mathematics Educational Chart" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">TLM / शैक्षणिक साहित्य</div>
+                        <div class="gallery-item-title">Math Educational Chart / गणित शैक्षणिक तक्ता</div>
+                        <div class="gallery-item-desc">Beautiful handmade educational charts designed for school classroom teaching. / शालेय वर्गातील अध्यापनासाठी तयार केलेले आकर्षक स्वहस्ते लिखित शैक्षणिक तक्ते.</div>
+                    </div>
+                </div>
+
+                <!-- Item 12: TLM Exhibition & Presentation (TLM & First Aid) -->
+                <div class="gallery-item" data-category="tlm">
+                    <div class="gallery-img-container">
+                        <img src="gallary/extracted_images_img_13.png" alt="TLM Exhibition" loading="lazy">
+                    </div>
+                    <div class="gallery-caption-card">
+                        <div class="gallery-item-category">TLM / शैक्षणिक साहित्य</div>
+                        <div class="gallery-item-title">TLM Presentation / अध्यापन साहित्य प्रदर्शन</div>
+                        <div class="gallery-item-desc">Displaying handmade Teaching Learning Materials (TLMs) during college assessment. / महाविद्यालयातील मूल्यमापना दरम्यान स्वहस्ते बनवलेल्या शैक्षणिक साहित्याचे प्रदर्शन.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Semester 2 Gallery (Always Live) -->
+            <div class="semester-section-title">
+                <h3>Semester 2 / सत्र २</h3>
+            </div>
+            <div class="gallery-grid" id="gallery-grid-sem2">
+                <div class="sem2-placeholder">
+                    <span class="placeholder-icon" aria-hidden="true">⏳</span>
+                    <h4>Semester 2 Practicals in Progress</h4>
+                    <p>सत्र २ ची प्रात्यक्षिके आणि उपक्रम सध्या प्रगतीपथावर आहेत.<br>लवकरच या विभागातील फोटो अपडेट केले जातील.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B.Ed. Reflections & Viva Prep Section -->
+    <section id="reflections" class="section alt-bg">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Pedagogy · स्व-चिंतन</span>
+                <h2 class="section-title">
+                    Reflections &amp; B.Ed. Guidelines
+                    <span class="section-title-mr">चिंतनशील संवाद आणि मार्गदर्शक तत्त्वे</span>
+                </h2>
+                <p class="subtitle-text">Aligning Theory, Practicals &amp; Professional Takeaways / सिद्धांत आणि प्रात्यक्षिकांचे एकत्रीकरण</p>
+            </div>
+
+            <div class="reflection-shell">
+                <div class="card designer-card">
+                    <h3 class="card-heading">
+                        <span class="card-heading-icon gold">🧠</span>
+                        B.Ed. Reflective Takeaways / स्व-चिंतन
+                    </h3>
+
+                    <div class="reflection-tabs">
+                        <!-- Tab 1 -->
+                        <div class="reflection-tab-item active">
+                            <button type="button" class="reflection-tab-title" onclick="switchReflection(0)" style="width:100%; background:transparent; border:none; text-align:left;">
+                                <span>📚 Theory & Teaching / अध्ययन-अध्यापन चिंतन</span>
+                                <span class="tab-arrow">▼</span>
+                            </button>
+                            <div class="reflection-tab-content" style="display: block;">
+                                <p class="reflection-mr">"शैक्षणिक मानसशास्त्र, बाल्यअवस्था आणि बालकांचा विकास (BED 101) तसेच अध्यापनशास्त्राच्या सिद्धांतांचा (BED 201) प्रत्यक्ष वर्गातील अध्यापन प्रक्रियेत प्रभावी वापर केला. अध्यापन करताना जीन पियाजे यांचा बोधात्मक विकास सिद्धांत आणि लेव्ह व्यगोत्स्की यांचा सामाजिक-सांस्कृतिक सिद्धांत (Scaffolding) यांचा आधार घेतला. यामुळे वर्गातील वेगवेगळ्या गतीने शिकणाऱ्या विद्यार्थ्यांच्या गरजा ओळखून (Individual Differences) त्यांच्यासाठी योग्य शैक्षणिक कृतींची रचना करता आली. पाठाचे उद्दिष्टे (Instructional Objectives) साध्य करण्यासाठी वर्गात अध्यापनाची विविध कौशल्ये जसे की स्पष्टीकरण कौशल्य, चेतक बदल कौशल्य आणि प्रश्न कौशल्य यांचा मेळ घातल्याने विद्यार्थ्यांच्या वर्तनात आणि शिकण्याच्या गतीत सकारात्मक बदल घडवून आणता आले."</p>
+                                <p class="reflection-en">"Integrating core theories of child psychology (BED 101) and pedagogical systems (BED 201) radically transformed my approach to classroom instruction. By applying Jean Piaget's cognitive development theory and Lev Vygotsky's socio-cultural scaffolding constructs, I successfully accommodated diverse learning speeds and addressed individual differences. In designing lesson plans, I defined clear instructional objectives based on Bloom’s taxonomy and blended core micro-teaching skills—such as illustration, stimulus variation, and questioning techniques—which significantly elevated student participation, retention, and qualitative learning growth."</p>
+                            </div>
+                        </div>
+
+                        <!-- Tab 2 -->
+                        <div class="reflection-tab-item">
+                            <button type="button" class="reflection-tab-title" onclick="switchReflection(1)" style="width:100%; background:transparent; border:none; text-align:left;">
+                                <span>🏫 Internship / छात्रसेवाकाळ व प्रशासन</span>
+                                <span class="tab-arrow">▼</span>
+                            </button>
+                            <div class="reflection-tab-content">
+                                <p class="reflection-mr">"माध्यमिक शाळेतील दीर्घकालीन छात्रसेवाकाळ (BED 205) हा एक शिक्षक म्हणून व्यावसायिक परिपक्वता देणारा ठरला. केवळ वर्ग अध्यापनापुरते मर्यादित न राहता, शालेय प्रशासनाचे प्रत्यक्ष कामकाज समजून घेण्याची संधी मिळाली. यामध्ये शालेय दप्तराचे विविध अभिलेख (Registers), जसे की उपस्थिती पत्रक, साठा नोंदवही आणि निकालांचे संगणकीकरण यांचे प्रत्यक्ष व्यवस्थापन केले. याव्यतिरिक्त, सहशालेय उपक्रम (Co-curricular Activities) आणि सांस्कृतिक कार्यक्रमांचे नियोजन व संयोजन केले. पालक सभा (PTA) आणि शाळा व्यवस्थापन समितीच्या (SMC) बैठकांचे निरीक्षण केल्यामुळे शाळा, कुटुंब आणि समुदाय यांच्यातील परस्परसंबंधांचे महत्त्व समजले. या अनुभवामुळे माझ्यामध्ये नेतृत्वगुण, वेळेचे नियोजन आणि व्यावसायिक संवेदनशीलता वाढीस लागली."</p>
+                                <p class="reflection-en">"The immersive and continuous B.Ed. school internship (BED 205) served as a vital cornerstone for my professional growth, exposing me to the holistic mechanics of school administration. I actively participated in daily operational tasks, including maintaining official attendance registers, managing stock records, and preparing computerized student progress cards. Beyond classroom instructions, I conceptualized and executed diverse co-curricular, cultural, and sports events. Observing Parent-Teacher Association (PTA) and School Management Committee (SMC) assemblies deepened my understanding of community-school synergy, fostering key leadership qualities, collaborative skills, and professional ethics."</p>
+                            </div>
+                        </div>
+
+                        <!-- Tab 3 -->
+                        <div class="reflection-tab-item">
+                            <button type="button" class="reflection-tab-title" onclick="switchReflection(2)" style="width:100%; background:transparent; border:none; text-align:left;">
+                                <span>💻 EdTech & ICT / माहिती संप्रेषण व डिजिटल शिक्षण</span>
+                                <span class="tab-arrow">▼</span>
+                            </button>
+                            <div class="reflection-tab-content">
+                                <p class="reflection-mr">"शिक्षणात माहिती संप्रेषण तंत्रज्ञानाचा वापर (BED 207) आणि डिजिटल उपक्रम (BED 206) या कोर्सेसमुळे माझे अध्यापन आधुनिक बनले. पारंपरिक खडू आणि फळा पद्धतीला आधुनिक डिजिटल साधनांची जोड दिली. वर्गात अध्यापनासाठी पॉवरपॉईंट सादरीकरणे (PPTs), शैक्षणिक व्हिडिओ आणि संवादात्मक चित्रकृतींचा वापर केला. विद्यार्थ्यांच्या मूल्यमापनासाठी गुगल फॉर्म्स (Google Forms) आणि मनोरंजक ऑनलाईन क्विझ टूल्सचा वापर करून झटपट निकाल आणि मूल्यनिर्धारण केले. तसेच, राष्ट्रीय स्तरावरील SWAYAM, DIKSHA आणि NPTEL यांसारख्या ई-अध्ययन व्यासपीठांचे सखोल विश्लेषण केले. डिजिटल साक्षरतेसोबतच सायबर सुरक्षा नियम, कॉपीराईट कायदे आणि नैतिक डिजिटल नागरिकत्व (Digital Citizenship) या घटकांचे महत्त्व समजून घेऊन विद्यार्थ्यांमध्ये त्याबद्दल जागरूकता निर्माण केली."</p>
+                                <p class="reflection-en">"Proficiency in the application of Information & Communication Technology (BED 207) and modern digital initiatives (BED 206) empowered me to transition from a teacher-centric to a technology-enabled student-centric paradigm. I designed multi-media rich lessons utilizing interactive PowerPoint presentations, educational videos, and simulations. I implemented online formative assessment tools, such as Google Forms, to capture real-time learning analytics. Furthermore, analyzing national digital portals like SWAYAM, NPTEL, and DIKSHA enriched my understanding of hybrid learning ecosystems, while incorporating cybersecurity, digital copyrights, and responsible digital citizenship into my lessons."</p>
+                            </div>
+                        </div>
+
+                        <!-- Tab 4 -->
+                        <div class="reflection-tab-item">
+                            <button type="button" class="reflection-tab-title" onclick="switchReflection(3)" style="width:100%; background:transparent; border:none; text-align:left;">
+                                <span>🌱 Wellness & Social / योगा व समुदाय सहभाग</span>
+                                <span class="tab-arrow">▼</span>
+                            </button>
+                            <div class="reflection-tab-content">
+                                <p class="reflection-mr">"योगा शिक्षण (BED 107) आणि समुदाय पोहोच उपक्रम (BED 208) या प्रात्यक्षिकांमुळे शिक्षकाचे सामाजिक उत्तरदायित्व आणि विद्यार्थ्यांच्या सर्वांगीण विकासाचे (Holistic Development) महत्त्व समजले. शालेय स्तरावर योगासने, प्राणायाम आणि ध्यानधारणा आयोजित करून विद्यार्थ्यांमध्ये मानसिक एकाग्रता आणि शारीरिक तंदुरुस्ती वाढवण्यासाठी प्रयत्न केले. समुदाय पोहोच उपक्रमांतर्गत स्वच्छता अभियान, कचरा व्यवस्थापन जनजागृती आणि स्थानिक समाजोपयोगी संस्थांना (वृद्धाश्रम व विशेष शाळा) भेटी दिल्या. या प्रत्यक्ष सामाजिक अनुभवामुळे समाज संवेदनशील शिक्षक घडण्यास मदत झाली. वर्गखोलीतील शिक्षणाला खऱ्या जगातील सामाजिक आव्हानांशी जोडून विद्यार्थ्यांमध्ये सहकार्य, संवेदनशीलता, पर्यावरण प्रेम आणि संघभावना ही मानवी मूल्ये रुजवणे शक्य झाले."</p>
+                                <p class="reflection-en">"Integrating Yoga Education (BED 107) and Community Engagement programs (BED 208) underscored the critical importance of a teacher's social responsibility and holistic student development. By organizing structured yoga, pranayama, and mindfulness sessions, I helped students improve mental concentration and physical wellness. Participating in direct community outreach campaigns—such as cleanliness drives, waste-management awareness, and visits to social welfare institutes (special schools and old-age homes)—cultivated social empathy. This experiential learning bridged classroom instruction with community needs, nurturing core human values of cooperation, environmental stewardship, and civic leadership."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B.Ed. Examiner Feedback Corner / Digital Guestbook -->
+    <section id="feedback-corner" class="section">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Guestbook · अभिप्राय</span>
+                <h2 class="section-title">
+                    Examiner Feedback Corner
+                    <span class="section-title-mr">आदरणीय परीक्षक अभिप्राय नोंदणी पुस्तिका</span>
+                </h2>
+                <p class="subtitle-text">Share your valuable blessings &amp; assessment / आपले अमूल्य शुभाशीर्वाद आणि मूल्यमापन नोंदवा</p>
+            </div>
+
+            <div class="feedback-grid">
+                <!-- Form Column -->
+                <div class="card designer-card">
+                    <h3 class="card-heading">
+                        <span class="card-heading-icon maroon">📝</span>
+                        Record Feedback / अभिप्राय नोंदवा
+                    </h3>
+
+                    <form id="feedback-form" class="feedback-form" onsubmit="submitFeedback(event)">
+                        <div class="form-field">
+                            <label for="examiner-name">Full Name / संपूर्ण नाव <span class="req-star">*</span></label>
+                            <input type="text" id="examiner-name" required placeholder="e.g. Dr. Sachin Patil / डॉ. सचिन पाटील">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="examiner-designation">Designation / पद <span class="req-star">*</span></label>
+                            <input type="text" id="examiner-designation" required placeholder="e.g. External Examiner / बाह्य परीक्षक">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="examiner-institution">Institution &amp; University / संस्था व विद्यापीठ <span class="req-star">*</span></label>
+                            <input type="text" id="examiner-institution" required placeholder="e.g. Savitribai Phule Pune University (SPPU)">
+                        </div>
+
+                        <div class="form-field">
+                            <label>Rating / मूल्यमापन <span class="req-star">*</span></label>
+                            <div class="star-rating-selector" role="radiogroup" aria-label="Rating">
+                                <span class="rating-star" data-value="1" onclick="setRating(1)">★</span>
+                                <span class="rating-star" data-value="2" onclick="setRating(2)">★</span>
+                                <span class="rating-star" data-value="3" onclick="setRating(3)">★</span>
+                                <span class="rating-star" data-value="4" onclick="setRating(4)">★</span>
+                                <span class="rating-star" data-value="5" onclick="setRating(5)">★</span>
+                            </div>
+                            <input type="hidden" id="examiner-rating" value="5" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="examiner-comments">Blessings &amp; Feedback / शुभाशीर्वाद व अभिप्राय <span class="req-star">*</span></label>
+                            <textarea id="examiner-comments" required rows="4" placeholder="Write your valuable feedback or assessment here... / आपले अमूल्य मार्गदर्शन किंवा अभिप्राय येथे लिहा..."></textarea>
+                        </div>
+
+                        <button type="submit" class="project-view-btn">
+                            <span>✍️ Submit Feedback / अभिप्राय नोंदवा</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Testimonials Wall Column -->
+                <div class="card designer-card feedback-wall-card">
+                    <h3 class="card-heading">
+                        <span class="card-heading-icon">🏛️</span>
+                        Examiner Remarks / अभिप्राय फलक
+                    </h3>
+
+                    <div id="feedback-list-container">
+                        <!-- Dynamically filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Personal Details Section -->
+    <section id="contact" class="section dark-bg">
+        <div class="container fade-in">
+            <div class="section-header">
+                <span class="section-eyebrow">Connect · संपर्क</span>
+                <h2 class="section-title text-light">
+                    Contact &amp; Personal Details
+                    <span class="section-title-mr">संपर्क आणि वैयक्तिक माहिती</span>
+                </h2>
+            </div>
+
+            <div class="grid-2">
+                <div class="card designer-card contact-info-card">
+                    <h3 class="card-heading">
+                        <span class="card-heading-icon">👤</span>
+                        Personal Details / वैयक्तिक माहिती
+                    </h3>
+                    <ul class="personal-list">
+                        <li>🎂 <strong>Date of Birth / जन्मदिनांक:</strong> 12 November 1997</li>
+                        <li>👩 <strong>Gender / लिंग:</strong> Female / स्त्री</li>
+                        <li>💍 <strong>Marital Status / वैवाहिक स्थिती:</strong> Married / विवाहित</li>
+                        <li>🎧 <strong>Hobbies / छंद:</strong> Listening to music, Reading / संगीत ऐकणे, वाचन करणे.</li>
+                        <li>🗣️ <strong>Languages / भाषा:</strong> Marathi, Hindi &amp; English.</li>
+                    </ul>
+                </div>
+
+                <div class="card designer-card contact-info-card">
+                    <h3 class="card-heading">
+                        <span class="card-heading-icon maroon">📞</span>
+                        Contact / संपर्क
+                    </h3>
+                    <div class="contact-detail-row">
+                        <strong>📱 Mobile / मोबाईल</strong>
+                        <a href="tel:+917588625587">+91 7588625587</a>
+                    </div>
+                    <div class="contact-detail-row">
+                        <strong>📧 Email / ई-मेल</strong>
+                        <a href="mailto:haraderupali@gmail.com">haraderupali@gmail.com</a>
+                    </div>
+                    <div class="contact-detail-row">
+                        <strong>📍 Address / पत्ता</strong>
+                        <span>A/P-Ale, Tal-Junnar, Dist- Pune 412411<br>मु.पो. आळे, ता. जुन्नर, जि. पुणे ४१२४११</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card designer-card contact-form-card">
+                <h3 class="card-heading" style="justify-content: center;">
+                    <span class="card-heading-icon teal">✉️</span>
+                    Send a Message / संपर्क साधा
+                </h3>
+                <form id="contact-form" class="contact-form-grid" onsubmit="handleContactSubmit(event)">
+                    <div class="form-field">
+                        <label for="contact-name">Your Name / तुमचे नाव</label>
+                        <input type="text" id="contact-name" required placeholder="Your Name / तुमचे नाव">
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-email">Your Email / तुमचा ई-मेल</label>
+                        <input type="email" id="contact-email" required placeholder="Your Email / तुमचा ई-मेल">
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-message">Your Message / तुमचा संदेश</label>
+                        <textarea id="contact-message" required rows="4" placeholder="Your Message / तुमचा संदेश"></textarea>
+                    </div>
+                    <button type="submit" class="contact-submit-btn">Send Message via Email / ई-मेल द्वारे संदेश पाठवा ✉️</button>
+                    <div id="contact-status" class="form-status-msg" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+
+            <div class="declaration designer-card">
+                <p>⚖️ <strong>Declaration:</strong> I hereby declare that all the above information is true to the best of my knowledge.<br>
+                <strong>प्रतिज्ञापत्र:</strong> मी याद्वारे घोषित करते की, वरील सर्व माहिती माझ्या माहितीनुसार आणि विश्वासावर सत्य आहे.</p>
+                <div class="signature">
+                    <p class="signature-name">— Rupali Bhaskar Harde ✍️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Rupali Bhaskar Harde · SPPU B.Ed. E-Portfolio. All rights reserved.</p>
+    </footer>
+
+    <!-- Single Floating Back to Top Button -->
+    <button type="button" id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="वर जा / Go to Top" aria-label="Back to top">
+        ↑
+    </button>
+
+    <!-- Document Viewer Modal -->
+    <div id="project-viewer-modal" class="viewer-modal" role="dialog" aria-modal="true" aria-labelledby="viewer-project-title">
+        <div class="viewer-container">
+            <div class="viewer-sidebar">
+                <div class="sidebar-header">
+                    <h4 id="viewer-sidebar-title">Pages / पाने</h4>
+                    <p id="viewer-sidebar-subtitle">Click to jump / पानावर जा</p>
+                </div>
+                <div id="viewer-thumbnails" class="thumbnail-container"></div>
+            </div>
+
+            <div class="viewer-main">
+                <div class="viewer-top-bar">
+                    <div class="viewer-title-info">
+                        <h3 id="viewer-project-title">Project Title</h3>
+                        <p id="viewer-project-subtitle">B.Ed. Practical Project</p>
+                    </div>
+                    <div class="viewer-actions">
+                        <a id="viewer-download-pdf" href="#" target="_blank" class="pdf-download-link" title="Open original PDF">
+                            <span>📄 Original PDF</span>
+                        </a>
+                        <button type="button" id="viewer-info-btn" class="info-toggle-btn" onclick="toggleViewerInfo()" title="विषयाची सविस्तर माहिती / Subject Information">
+                            <span>💡 Info / माहिती</span>
+                        </button>
+                        <button type="button" class="close-viewer-btn" onclick="closeProjectViewer()" title="Close Viewer / बंद करा" aria-label="Close document viewer">&times;</button>
+                    </div>
+                </div>
+
+                <div class="viewer-canvas">
+                    <div id="viewer-spinner" class="viewer-loader">
+                        <div class="spinner"></div>
+                    </div>
+                    <div class="canvas-wrapper" id="canvas-wrapper">
+                        <img id="viewer-active-image" src="" alt="Active page">
+                    </div>
+                </div>
+
+                <div class="viewer-controls">
+                    <button type="button" id="viewer-prev-btn" class="nav-arrow-btn" onclick="navigateViewer(-1)" title="Previous Page / मागील पान (Left Arrow)" aria-label="Previous page">&lt;</button>
+                    <div class="page-indicator-panel">
+                        <span id="viewer-page-indicator" class="page-indicator">Page 1 of 10</span>
+                    </div>
+                    <button type="button" id="viewer-next-btn" class="nav-arrow-btn" onclick="navigateViewer(1)" title="Next Page / पुढील पान (Right Arrow)" aria-label="Next page">&gt;</button>
+                </div>
+            </div>
+
+            <div id="viewer-info-panel" class="viewer-info-panel">
+                <div class="info-panel-header">
+                    <div class="info-panel-title">
+                        <h4>विषय माहिती / Subject Info</h4>
+                        <p>Curriculum &amp; Syllabus Details</p>
+                    </div>
+                    <button type="button" class="close-panel-btn" onclick="toggleViewerInfo(false)" title="Close Panel / बंद करा" aria-label="Close info panel">&times;</button>
+                </div>
+                <div class="info-panel-body" id="viewer-info-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Lightbox Modal for Photo Gallery -->
+    <div id="gallery-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Gallery Photo Preview">
+        <div class="lightbox-content">
+            <button type="button" class="close-lightbox-btn" onclick="closeLightbox()" title="Close / बंद करा" aria-label="Close photo preview">&times;</button>
+            <img id="lightbox-img" class="lightbox-img" src="" alt="Expanded View">
+            <div class="lightbox-caption-panel">
+                <div id="lightbox-title" class="lightbox-title">Photo Title</div>
+                <div id="lightbox-desc" class="lightbox-desc">Photo Description</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
